@@ -1,0 +1,27 @@
+{
+    "name": "globalfunc/fibook",
+    "description": "Laravel booking management",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Fibook\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Fibook\\FibookServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "filament/filament": "^3.3",
+        "livewire/livewire": "^3.0",
+        "livewire/flux": "^2.1.1",
+        "nesbot/carbon": "^3.8.4",
+        "spatie/laravel-livewire-wizard": "^2.4"
+    }
+}
