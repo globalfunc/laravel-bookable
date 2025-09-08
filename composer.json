@@ -1,5 +1,5 @@
 {
-    "name": "globalfunc/fibook",
+    "name": "globalfunc/laravel-bookable",
     "description": "Laravel booking management",
     "type": "library",
     "license": "MIT",
